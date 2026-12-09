@@ -18,6 +18,11 @@ open_questions_*.md
 rework_pres_*.md
 beamer/rework_*.md
 
+# Speaker/design guide notes
+beamer/STYLE.md
+beamer/TALK_SCRIPT.md
+beamer/TALK_TIMING.md
+
 # LaTeX build artifacts
 *.aux
 *.bbl
