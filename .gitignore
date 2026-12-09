@@ -43,3 +43,4 @@ beamer/scripts/generate_*.py
 *.synctex.gz
 *-SAVE-ERROR
 beamer/*.pdf
+!beamer/main.pdf
