@@ -24,6 +24,9 @@ beamer/STYLE.md
 beamer/TALK_SCRIPT.md
 beamer/TALK_TIMING.md
 
+# Figure generators belong to the benchmarking repo (benchmark_attn/analysis/)
+beamer/scripts/generate_*.py
+
 # LaTeX build artifacts
 *.aux
 *.bbl
