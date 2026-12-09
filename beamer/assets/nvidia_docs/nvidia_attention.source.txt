@@ -1,0 +1,9 @@
+source: NVIDIA cuDNN documentation page "Attention"
+snapshot: attention_local.html (local print source)
+generated: chromium --headless --disable-gpu --no-sandbox \
+    --no-pdf-header-footer \
+    --print-to-pdf=beamer/assets/nvidia_docs/nvidia_attention.pdf \
+    "file://$PWD/beamer/assets/nvidia_docs/attention_local.html"
+note: browser headers/footers are disabled. Do not print this page from the
+interactive browser dialog with headers/footers enabled, or the local
+file:// URL leaks into every page footer.
