@@ -1,0 +1,36 @@
+# Large working material and alternate deck versions
+qa/
+tts/
+beamer-facts/
+beamer-pre-0069/
+beamer/renders/
+template/tud_templates/
+output.*
+*.mp3
+
+# Old deliverables and working notes
+expert_questions_top10.md
+expert_questions_top10.pdf
+presentation-remarks0611.pdf
+TUD_Presentation.pptx
+notes_*.md
+open_questions_*.md
+rework_pres_*.md
+beamer/rework_*.md
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.run.xml
+*.snm
+*.toc
+*.synctex.gz
+*-SAVE-ERROR
+beamer/*.pdf
